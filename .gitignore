@@ -1,0 +1,16 @@
+# Entorno
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Salidas generadas al usar la skill (viven en la carpeta de trabajo del usuario, no aquí)
+dist/
+!ejemplos/dist/
+ANUNCIOS-*.md
+!ejemplos/ANUNCIOS-*.md
+MI-NEGOCIO.md
+!templates/MI-NEGOCIO.md
+hooks-*.csv
+spy-*.md
+spy-last.json

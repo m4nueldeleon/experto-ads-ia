@@ -1,0 +1,341 @@
+{
+ "semana": "2026-09-07",
+ "negocio": "Negocio de ejemplo (clínica dental + taller presencial)",
+ "grabacion": "Jueves 4 de septiembre · 10:00 · consultorio y casa",
+ "ppm": 155,
+ "talentos": {
+  "DRA": {
+   "nombre": "La doctora (dueña de la clínica)",
+   "color": "#1F7A8C"
+  },
+  "MEN": {
+   "nombre": "El mentor (dueño del taller)",
+   "color": "#B8891E"
+  }
+ },
+ "embudos": {
+  "F1": {
+   "nombre": "Valoración dental gratis → cita",
+   "landing": "https://example.com/valoracion",
+   "objetivo": "Cita agendada",
+   "metrica": "Costo por cita agendada < $150 MXN",
+   "contexto": "Clínica de barrio con agenda a media capacidad entre semana. Las citas se agendan en la página; el recordatorio va por WhatsApp.",
+   "presupuesto": "$450 MXN/día (3 × $150) por prueba de 3 variantes",
+   "audiencia": "Radio de 10 km, 30–60 años, excluir pacientes actuales"
+  },
+  "F2": {
+   "nombre": "Taller presencial gratuito para dueños de negocio",
+   "landing": "https://example.com/taller-⟦ciudad⟧",
+   "objetivo": "Registro gratis",
+   "metrica": "Costo por registro < $45 MXN",
+   "contexto": "Gira de talleres gratuitos de una mañana; la venta del programa se hace en sala. Un solo video sirve para todas las ciudades gracias a los pickups.",
+   "pickups": [
+    "Querétaro · 12 de septiembre · 10 am · sede por confirmar",
+    "León · 14 de septiembre · 6 pm · sede por confirmar"
+   ],
+   "presupuesto": "$1,500 MXN/día por prueba de 3 variantes",
+   "audiencia": "Ciudad + 50 km, 28–58 años, excluir registrados"
+  }
+ },
+ "decisiones": [
+  {
+   "pregunta": "Emojis en el texto primario",
+   "opciones": "A: sin emojis · B: con emojis. Se suben los dos textos por video; decide el costo por resultado a 72 h."
+  }
+ ],
+ "ads": [
+  {
+   "id": "AD-DENTAL-DRA-01",
+   "embudo": "F1",
+   "titulo": "Ahorita no me duele",
+   "talento": "DRA",
+   "arquetipo": "Excusa citada (consultorio)",
+   "temperatura": "Frío",
+   "objetivo": "Cita agendada (valoración gratis)",
+   "duracion": 35,
+   "set": "Consultorio · sillón dental de fondo, luz de ventana",
+   "vestuario": "Bata blanca, sin cubrebocas",
+   "plano": "PM; el hook se dice imitando al paciente (cejas arriba, media sonrisa) y luego cambia a serio; PP en «un implante»",
+   "hipotesis": "Citar la excusa textual del paciente convierte mejor que «promoción de limpieza» porque el público se oye a sí mismo en la primera frase.",
+   "metrica": "Costo por cita < $150 MXN a 72 h · retención a 3 s > 35 %",
+   "guion": [
+    {
+     "intencion": "[imitando al paciente, con cariño]",
+     "texto": "'Ahorita no me duele, luego voy.' (pausa) Esa frase me la dicen todos los lunes."
+    },
+    {
+     "intencion": "[serio, directo]",
+     "texto": "Y casi siempre la dice alguien que ya lleva **meses** masticando de un solo lado."
+    },
+    {
+     "intencion": "[explicando, sin tecnicismos]",
+     "texto": "Fíjate: una caries que hoy se arregla en veinte minutos, en seis meses es una endodoncia. / Y en un año, un **implante**."
+    },
+    {
+     "intencion": "[invitación, cálida, al lente]",
+     "texto": "Por eso la valoración es **gratis**. Vienes, revisamos, y te digo la verdad sin compromiso. / Agenda aquí abajo. (pausa larga) Toma dos minutos."
+    }
+   ],
+   "pickup": null,
+   "hooks_alt": [
+    "'Luego voy.' Dos palabras que cuestan un implante.",
+    "Si masticas de un solo lado, esto es para ti."
+   ],
+   "captions": [
+    {
+     "t": "0:00",
+     "texto": "'AHORITA NO ME DUELE'"
+    },
+    {
+     "t": "0:06",
+     "texto": "TODOS LOS LUNES"
+    },
+    {
+     "t": "0:12",
+     "texto": "20 MINUTOS HOY"
+    },
+    {
+     "t": "0:17",
+     "texto": "6 MESES: ENDODONCIA"
+    },
+    {
+     "t": "0:21",
+     "texto": "1 AÑO: IMPLANTE"
+    },
+    {
+     "t": "0:26",
+     "texto": "VALORACIÓN GRATIS"
+    },
+    {
+     "t": "0:31",
+     "texto": "AGENDA AQUÍ ABAJO"
+    }
+   ],
+   "broll": [
+    "Inserto 1.5 s en 0:13: instrumental limpio sobre la bandeja (real, grabar en el consultorio)",
+    "Inserto 2 s en 0:22: radiografía en pantalla (real, sin datos del paciente)"
+   ],
+   "tarjeta": "'Valoración gratis · Agenda hoy' — entra en 0:26 y se queda hasta el final",
+   "musica": "Sin música hasta 0:26; cama suave en el CTA",
+   "disclaimer": null,
+   "archivo": "DRA Consultorio 04/09/26 Ahorita no me duele | CLINICA",
+   "copy": {
+    "primarios": [
+     "'Ahorita no me duele, luego voy.' Esa frase cuesta un implante. Valoración gratis esta semana, sin compromiso. Agenda aquí.",
+     "Una caries hoy son 20 minutos. En seis meses, una endodoncia. En un año, un implante. Valoración gratis: agenda en dos minutos.",
+     "Si masticas de un solo lado, ya sabes de qué hablo. Valoración gratis, te digo la verdad sin compromiso. Agenda aquí."
+    ],
+    "titulo": "Valoración dental gratis",
+    "descripcion": "Sin compromiso · 20 min",
+    "boton": "Reservar",
+    "url": "https://example.com/valoracion?utm_source=meta&utm_medium=paid&utm_campaign=valoracion&utm_content=AD-DENTAL-DRA-01"
+   },
+   "_real": 30,
+   "_palabras": 74,
+   "_bloques": [
+    [
+     "0-6",
+     "[imitando al paciente, con cariño]",
+     "'Ahorita no me duele, luego voy.' (pausa) Esa frase me la dicen todos los lunes."
+    ],
+    [
+     "6-12",
+     "[serio, directo]",
+     "Y casi siempre la dice alguien que ya lleva **meses** masticando de un solo lado."
+    ],
+    [
+     "12-21",
+     "[explicando, sin tecnicismos]",
+     "Fíjate: una caries que hoy se arregla en veinte minutos, en seis meses es una endodoncia. / Y en un año, un **implante**."
+    ],
+    [
+     "21-30",
+     "[invitación, cálida, al lente]",
+     "Por eso la valoración es **gratis**. Vienes, revisamos, y te digo la verdad sin compromiso. / Agenda aquí abajo. (pausa larga) Toma dos minutos."
+    ]
+   ],
+   "_captions": [
+    {
+     "t": "0:00",
+     "texto": "'AHORITA NO ME DUELE'"
+    },
+    {
+     "t": "0:05",
+     "texto": "TODOS LOS LUNES"
+    },
+    {
+     "t": "0:10",
+     "texto": "20 MINUTOS HOY"
+    },
+    {
+     "t": "0:15",
+     "texto": "6 MESES: ENDODONCIA"
+    },
+    {
+     "t": "0:18",
+     "texto": "1 AÑO: IMPLANTE"
+    },
+    {
+     "t": "0:22",
+     "texto": "VALORACIÓN GRATIS"
+    },
+    {
+     "t": "0:27",
+     "texto": "AGENDA AQUÍ ABAJO"
+    }
+   ],
+   "_estado": "ok"
+  },
+  {
+   "id": "AD-TALLER-MEN-01",
+   "embudo": "F2",
+   "titulo": "Un empleo que te compraste",
+   "talento": "MEN",
+   "arquetipo": "Vida del cliente (casa)",
+   "temperatura": "Frío",
+   "objetivo": "Registro gratis",
+   "duracion": 35,
+   "set": "Casa · comedor o sillón, luz de ventana",
+   "vestuario": "Camisa casual, sin logo",
+   "plano": "PM sentado a la mesa con el celular boca abajo; PP en «un empleo que te compraste»",
+   "hipotesis": "Abrir con la vida del dueño (tiempo, enfermarse, abrir y cerrar) supera al hook que abre con el taller, y el pickup ⟦CIUDAD⟧ permite un solo video para toda la gira.",
+   "metrica": "Costo por registro < $45 MXN a 72 h · retención a 3 s > 35 %",
+   "guion": [
+    {
+     "intencion": "[pausado, como un amigo]",
+     "texto": "Emprendiste para tener tiempo. (pausa) ¿Y cuánto tiempo tienes?"
+    },
+    {
+     "intencion": "[cercano, sin regaño]",
+     "texto": "Abres tú, cierras tú, cobras tú. Si te enfermas, el negocio se enferma contigo."
+    },
+    {
+     "intencion": "[serio, bajando la voz]",
+     "texto": "Fíjate bien: eso no es una empresa. / Es un **empleo que te compraste**."
+    },
+    {
+     "intencion": "[con esperanza, subiendo]",
+     "texto": "La diferencia está en los sistemas. Y un sistema se aprende en una mañana, no en diez años."
+    },
+    {
+     "intencion": "[invitación directa, al lente]",
+     "texto": "Por eso voy a estar en ⟦CIUDAD⟧ el ⟦FECHA⟧ con un taller gratuito para dueños de negocio. / Regístrate aquí abajo. (pausa larga) Y este domingo, apaga el celular."
+    }
+   ],
+   "pickup": "Por eso voy a estar en ⟦CIUDAD⟧ el ⟦FECHA⟧ con un taller gratuito para dueños de negocio. Regístrate aquí abajo.",
+   "hooks_alt": [
+    "Si te enfermas, ¿el negocio abre?",
+    "'Yo lo hago más rápido.' Esa frase es la jaula."
+   ],
+   "captions": [
+    {
+     "t": "0:00",
+     "texto": "¿CUÁNTO TIEMPO TIENES?"
+    },
+    {
+     "t": "0:05",
+     "texto": "ABRES TÚ, CIERRAS TÚ, COBRAS TÚ"
+    },
+    {
+     "t": "0:11",
+     "texto": "ESO NO ES UNA EMPRESA"
+    },
+    {
+     "t": "0:14",
+     "texto": "UN EMPLEO QUE TE COMPRASTE"
+    },
+    {
+     "t": "0:19",
+     "texto": "SE APRENDE EN UNA MAÑANA"
+    },
+    {
+     "t": "0:25",
+     "texto": "⟦CIUDAD⟧ · ⟦FECHA⟧ · GRATIS"
+    },
+    {
+     "t": "0:31",
+     "texto": "APAGA EL CELULAR"
+    }
+   ],
+   "broll": [
+    "Inserto 1.5 s en 0:06: celular boca abajo sobre la mesa (real, grabar en set)",
+    "Inserto 2 s en 0:26: sala llena de un taller anterior (material propio)"
+   ],
+   "tarjeta": "Ciudad · fecha · sede — entra en 0:25 y se queda; se cambia por ciudad",
+   "musica": "Cama acústica suave desde 0:12, sube en 0:25",
+   "disclaimer": null,
+   "archivo": "MEN Casa ⟦Ciudad⟧ ⟦DD/MM/AA⟧ Un empleo que te compraste | TALLER",
+   "copy": {
+    "primarios": [
+     "Emprendiste para tener tiempo. ¿Y cuánto tiempo tienes? Taller gratuito para dueños de negocio en ⟦Ciudad⟧, ⟦fecha⟧. Regístrate.",
+     "Abres tú, cierras tú, cobras tú. Eso no es una empresa: es un empleo que te compraste. Aprende a ponerle sistemas en una mañana. Gratis en ⟦Ciudad⟧.",
+     "Si te enfermas, ¿el negocio abre? Si dudaste, ven al taller gratuito de ⟦Ciudad⟧ el ⟦fecha⟧. Regístrate aquí."
+    ],
+    "titulo": "Taller gratuito · ⟦Ciudad⟧ ⟦fecha⟧",
+    "descripcion": "Registro gratis · Cupo limitado",
+    "boton": "Registrarte",
+    "url": "https://example.com/taller-⟦ciudad⟧?utm_source=meta&utm_medium=paid&utm_campaign=taller-⟦ciudad⟧&utm_content=AD-TALLER-MEN-01"
+   },
+   "_real": 32,
+   "_palabras": 80,
+   "_bloques": [
+    [
+     "0-4",
+     "[pausado, como un amigo]",
+     "Emprendiste para tener tiempo. (pausa) ¿Y cuánto tiempo tienes?"
+    ],
+    [
+     "4-9",
+     "[cercano, sin regaño]",
+     "Abres tú, cierras tú, cobras tú. Si te enfermas, el negocio se enferma contigo."
+    ],
+    [
+     "9-14",
+     "[serio, bajando la voz]",
+     "Fíjate bien: eso no es una empresa. / Es un **empleo que te compraste**."
+    ],
+    [
+     "14-21",
+     "[con esperanza, subiendo]",
+     "La diferencia está en los sistemas. Y un sistema se aprende en una mañana, no en diez años."
+    ],
+    [
+     "21-32",
+     "[invitación directa, al lente]",
+     "Por eso voy a estar en ⟦CIUDAD⟧ el ⟦FECHA⟧ con un taller gratuito para dueños de negocio. / Regístrate aquí abajo. (pausa larga) Y este domingo, apaga el celular."
+    ]
+   ],
+   "_captions": [
+    {
+     "t": "0:00",
+     "texto": "¿CUÁNTO TIEMPO TIENES?"
+    },
+    {
+     "t": "0:05",
+     "texto": "ABRES TÚ, CIERRAS TÚ, COBRAS TÚ"
+    },
+    {
+     "t": "0:10",
+     "texto": "ESO NO ES UNA EMPRESA"
+    },
+    {
+     "t": "0:13",
+     "texto": "UN EMPLEO QUE TE COMPRASTE"
+    },
+    {
+     "t": "0:17",
+     "texto": "SE APRENDE EN UNA MAÑANA"
+    },
+    {
+     "t": "0:23",
+     "texto": "⟦CIUDAD⟧ · ⟦FECHA⟧ · GRATIS"
+    },
+    {
+     "t": "0:28",
+     "texto": "APAGA EL CELULAR"
+    }
+   ],
+   "_estado": "ok"
+  }
+ ]
+}
