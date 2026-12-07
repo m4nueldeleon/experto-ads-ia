@@ -54,6 +54,10 @@ servicios financieros**, revisa las políticas de anuncios de Meta antes de escr
 [ ] Si usa avatar o voz clonada → etiqueta + línea de consentimiento
 [ ] No aparece nadie de la lista de MI-NEGOCIO.md §7
 [ ] Precio solo donde la oferta lo permite
+[ ] Cada marca nombrada en pantalla con su logo real anotado en producción; ningún ícono genérico
+[ ] La última frase cierra la idea; en el video, la última palabra completa con ≥ 0.18 s de aire
+[ ] Ningún texto agregado < 36 px de alto (lienzo de 1080) ni sellos de fecha de relleno
+[ ] Nombres de producto y marca verificados en su fuente oficial
 ```
 
 Si algún punto falla → STOP. No se entrega; se corrige o se escala al dueño.
