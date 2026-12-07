@@ -135,6 +135,29 @@ el ángulo y se escribe con nuestra voz.
 - Recuérdale al usuario el ciclo semanal: lunes lectura y `/spy` · martes guiones · miércoles grabación ·
   jueves edición · viernes subida · lunes siguiente, lectura de 72 h.
 
+## Reglas de todo video (7-dic-2026)
+
+Aplican a cada anuncio: al guion y a lo que escribes en su capa de producción, que es lo único que lee el editor.
+
+- **Logos reales.** Toda marca o producto que el anuncio nombre en pantalla (tarjeta, lista, dato de apoyo) lleva su
+  logo real (brand kit oficial o simple-icons); en producción anotas cuál. Un ícono genérico o un emoji en su lugar es
+  falla. Nunca logos ni personajes de terceros como decoración.
+- **Hook a una industria.** Quien lo ve en frío nunca te ha visto: el hook nombra primero a la industria (restauranteros,
+  inmobiliarias, clínicas…), no a un nicho estrecho, y en 3 s dice qué gana si se queda. En un anuncio que califica, la
+  industria va en el hook y el filtro fino (tamaño, ticket) después.
+- **Inicio y cierre completos.** El guion arranca con la idea puesta y la última frase cierra la idea (nunca en «y»,
+  «de», «que» ni a media lista). En producción: el corte final deja la última palabra completa y 0.18 s o más de aire.
+- **Sin textos chiquitos de relleno.** Nada de sellos de fecha ni subtítulos de adorno. Todo texto agregado mide 36 px
+  o más de alto en el lienzo de 1080; el aviso legal y los créditos no cuentan como relleno.
+- **B-roll en cada ejemplo.** Lo que el guion pone de ejemplo se ve. Orden: material real del negocio (tu local, tu
+  equipo, tu archivo de fotos y videos) → tu banco de material → stock con licencia → generado con IA (nunca personas).
+- **Nombres bien dichos y bien escritos.** Cada nombre de producto o marca se verifica en su fuente oficial antes de
+  escribirlo. Si el talento lo dice mal, el subtítulo y la tarjeta lo escriben bien y la palabra mocha se corta o se
+  tapa; el editor escucha cada corte que cae junto a un nombre propio (±1 s).
+- **Stock premium, a mano.** Si tienes suscripción de stock premium (Envato u otra), búscalo ahí primero (su buscador
+  o su MCP) antes del stock gratuito o de generar, y **descarga a mano**: sus términos prohíben descargar con bots o
+  scripts. La capa de producción lista qué descargar: título, enlace y para qué segundo del anuncio.
+
 ## Anti-patrones (te rechazan el trabajo)
 
 Hook con el evento o el producto en vez del dolor · "Hola, soy…" · clichés de IA · más de 3 puntos · dos
